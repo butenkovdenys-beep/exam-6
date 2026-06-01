@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+.venv/
+venv/
+my_env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Google ADK
+.adk/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
